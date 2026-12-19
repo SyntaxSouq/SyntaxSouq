@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="SyntaxSouq: Rotate → Automate → Verify → Prevent" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="SyntaxSouq: Rotate → Automate → Verify → Prevent" width="100%"></p>
 
 <p align="center"><strong>Defensive privacy &amp; security tooling: audit your own footprint.</strong></p>
 <p align="center">
@@ -46,4 +46,4 @@ Contributions are welcome, especially reproducible tests, honest limitations and
 
 ## Profile privacy
 
-No visitor counters or third-party statistics widgets. The banner is a local SVG; badges are static shields.io images. Account settings, repository pins and token revocation are manual: [PROFILE_PRIVACY.md](PROFILE_PRIVACY.md).
+No visitor counters or third-party statistics widgets. The banner is a locally rendered PNG (editable source in `assets/banner.svg`, regenerate with `scripts/make_assets.py`); badges are static shields.io images. Account settings, repository pins and token revocation are manual: [PROFILE_PRIVACY.md](PROFILE_PRIVACY.md).
