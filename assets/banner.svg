@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">SyntaxSouq — defensive privacy and security tooling</title>
+  <desc id="desc">Rotate, Automate, Verify, Prevent. Audit your own footprint.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11162b"/>
+      <stop offset="1" stop-color="#241b43"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="#334155" opacity="0.5">
+    <path d="M900 0v340M1000 0v340M1100 0v340M0 85h1200M0 170h1200M0 255h1200"/>
+  </g>
+  <text x="60" y="92" font-family="DejaVu Sans, sans-serif" font-size="46" font-weight="bold" fill="#f8fafc">SyntaxSouq</text>
+  <text x="62" y="138" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#cbd5e1">Defensive privacy &amp; security tooling</text>
+  <text x="62" y="171" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#94a3b8">Audit your own footprint.</text>
+  <path d="M80 245h1020" stroke="url(#line)" stroke-width="3"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold">
+    <circle cx="92" cy="245" r="9" fill="#a78bfa"/>
+    <text x="62" y="292" fill="#c4b5fd">ROTATE</text>
+    <circle cx="367" cy="245" r="9" fill="#a78bfa"/>
+    <text x="316" y="292" fill="#c4b5fd">AUTOMATE</text>
+    <circle cx="682" cy="245" r="9" fill="#22d3ee"/>
+    <text x="643" y="292" fill="#67e8f9">VERIFY</text>
+    <circle cx="1012" cy="245" r="9" fill="#11162b" stroke="#94a3b8" stroke-width="3"/>
+    <text x="966" y="292" fill="#cbd5e1">PREVENT</text>
+  </g>
+  <text x="952" y="323" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#94a3b8">roadmap</text>
+</svg>
