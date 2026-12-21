@@ -29,7 +29,7 @@ ShadowShift     →     GNOME extensions        →     TraceZero        →    
 | [CommitPrint](https://github.com/SyntaxSouq/CommitPrint) | Git identity, timezone and activity self-audit; CI Action | Clone, then `pipx install .` | v0.1.0 MVP |
 | [Unvoice](https://github.com/SyntaxSouq/Unvoice) | English writing-style linkability; optional local Ollama rewriting | Clone, then `pipx install .` | v0.1.0 MVP; uncalibrated |
 
-The same CLI packages also support `uv tool install`. New releases are prepared locally until the portfolio publisher is run; repository READMEs include step-by-step source installs. On PyPI only `shadowshift` and `tracezero-cli` are published — note TraceZero installs as **`tracezero-cli`** (the plain `tracezero` name is an unrelated project), and Ramform, CommitPrint, Unvoice, Caelyx and Acta install from their repositories. TraceZero's v0.1.1 and v0.1.2 histories remain available as tags in the canonical repository.
+The same CLI packages also support `uv tool install`. New releases are prepared locally until the portfolio publisher is run; repository READMEs include step-by-step source installs. On PyPI only `shadowshift` and `tracezero-cli` are published — note TraceZero installs as **`tracezero-cli`** (the plain `tracezero` name is an unrelated project), and Ramform, CommitPrint, Unvoice and Acta install from their repositories. TraceZero's v0.1.1 and v0.1.2 histories remain available as tags in the canonical repository.
 
 ## Defensive-scope principles
 
