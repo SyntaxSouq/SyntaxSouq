@@ -5,7 +5,10 @@
 <img alt="Self-audit scope" src="https://img.shields.io/badge/scope-self--audit-a78bfa">
 <img alt="Open source" src="https://img.shields.io/badge/open-source-22d3ee">
 <img alt="No tracking widgets" src="https://img.shields.io/badge/profile-no%20tracking%20widgets-334155">
+<a href="https://SyntaxSouq.github.io"><img alt="Live portfolio site" src="https://img.shields.io/badge/%F0%9F%8C%90%20live-syntaxsouq.github.io-4f46e5"></a>
 </p>
+
+<p align="center">🌐 Portfolio &amp; projects: <a href="https://SyntaxSouq.github.io">https://SyntaxSouq.github.io</a></p>
 
 I build small, inspectable tools to test privacy assumptions on systems, repositories and writing I own. Rotation alone isn't unlinkability; a score isn't a guarantee. Measure, understand the limits, and improve the configuration.
 
