@@ -23,10 +23,10 @@ ShadowShift     →     GNOME extensions        →     TraceZero        →    
 | [ShadowShift](https://github.com/SyntaxSouq/ShadowShift) | Tor circuit rotation on Linux | `pipx install shadowshift` | v2.0.1 |
 | [GNOME extensions](https://github.com/SyntaxSouq/Gnome-Extensions) | Desktop scans and Tor control | Clone, then `gnome-extensions pack` | v0.1.0; local installation |
 | [TraceZero](https://github.com/SyntaxSouq/TraceZero) | Network leaks, fingerprints and cross-session linkability | `pipx install tracezero-cli` | v0.1.3; consolidated repo |
-| [CommitPrint](https://github.com/SyntaxSouq/CommitPrint) | Git identity, timezone and activity self-audit; CI Action | Clone, then `uv tool install .` | v0.1.0 MVP |
-| [Unvoice](https://github.com/SyntaxSouq/Unvoice) | English writing-style linkability; optional local Ollama rewriting | Clone, then `uv tool install .` | v0.1.0 MVP; uncalibrated |
+| [CommitPrint](https://github.com/SyntaxSouq/CommitPrint) | Git identity, timezone and activity self-audit; CI Action | Clone, then `pipx install .` | v0.1.0 MVP |
+| [Unvoice](https://github.com/SyntaxSouq/Unvoice) | English writing-style linkability; optional local Ollama rewriting | Clone, then `pipx install .` | v0.1.0 MVP; uncalibrated |
 
-The same CLI packages also support `uv tool install`. New releases are prepared locally until the portfolio publisher is run; repository READMEs include source installs. TraceZero's v0.1.1 and v0.1.2 histories remain available as tags in the canonical repository.
+The same CLI packages also support `uv tool install`. New releases are prepared locally until the portfolio publisher is run; repository READMEs include step-by-step source installs. On PyPI only `shadowshift` and `tracezero-cli` are published — note TraceZero installs as **`tracezero-cli`** (the plain `tracezero` name is an unrelated project), and Ramform, CommitPrint, Unvoice, Caelyx and Acta install from their repositories. TraceZero's v0.1.1 and v0.1.2 histories remain available as tags in the canonical repository.
 
 ## Defensive-scope principles
 
